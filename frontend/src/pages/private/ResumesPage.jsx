@@ -199,7 +199,7 @@ export default function ResumesPage() {
                 </Button>
               </form>
 
-              <div className="flex flex-col items-center justify-center rounded-md border border-dashed border-line-strong bg-paper p-6 text-center">
+              <div className="flex flex-col items-center justify-center rounded-md border border-dashed border-line bg-paper p-6 text-center">
                 <Icon name="resumes" className="mb-3 h-7 w-7 text-ink-muted" />
                 <p className="text-sm font-medium text-ink">Or upload a PDF</p>
                 <p className="mb-4 mt-1 text-[13px] text-ink-muted">We extract the text for you. Up to 5 MB, text-based PDFs only.</p>

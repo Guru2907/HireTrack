@@ -192,7 +192,7 @@ export default function ResumeMatcherPage() {
                   <p className="text-sm text-ink-muted">None. Good coverage.</p>
                 ) : (
                   result.missingKeywords.map((keyword, index) => (
-                    <span key={`${keyword}-${index}`} className="rounded-full border border-line-strong bg-paper px-2.5 py-1 text-[12px] font-medium text-ink-soft">
+                    <span key={`${keyword}-${index}`} className="rounded-full border border-line bg-paper px-2.5 py-1 text-[12px] font-medium text-ink-soft">
                       {keyword}
                     </span>
                   ))

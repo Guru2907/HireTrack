@@ -4,7 +4,7 @@ export const fieldClasses = (hasError) =>
   `w-full rounded-[5px] border bg-paper-raised px-3 text-[15px] text-ink placeholder:text-ink-faint transition-colors duration-150 focus:outline-none focus:ring-2 ${
     hasError
       ? 'border-danger focus:border-danger focus:ring-danger/15'
-      : 'border-line-strong hover:border-ink-faint focus:border-accent focus:ring-accent/15'
+      : 'border-line-control hover:border-ink-faint focus:border-accent focus:ring-accent/15'
   }`;
 
 export function FieldLabel({ htmlFor, required, children }) {

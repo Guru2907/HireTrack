@@ -222,7 +222,7 @@ export default function ApplicationsPage() {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="Search company, role or notes"
-                  className="h-10 w-full rounded-[5px] border border-line-strong bg-paper-raised pl-9 pr-3 text-[15px] text-ink placeholder:text-ink-faint transition-colors hover:border-ink-faint focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/15"
+                  className="h-10 w-full rounded-[5px] border border-line-control bg-paper-raised pl-9 pr-3 text-[15px] text-ink placeholder:text-ink-faint transition-colors hover:border-ink-faint focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/15"
                 />
               </div>
               <Select
@@ -246,7 +246,7 @@ export default function ApplicationsPage() {
                     onClick={() => chooseFilter(value)}
                     aria-pressed={active}
                     className={`inline-flex h-8 items-center gap-2 rounded-full border px-3 text-[13px] font-medium transition-colors ${
-                      active ? 'border-ink bg-ink text-paper' : 'border-line bg-paper-raised text-ink-soft hover:border-line-strong hover:text-ink'
+                      active ? 'border-ink bg-ink text-paper' : 'border-line-control bg-paper-raised text-ink-soft hover:border-ink-muted hover:text-ink'
                     }`}
                   >
                     {value !== 'All' && <span className={`h-1.5 w-1.5 rounded-full ${STATUS_META[value].dot}`} aria-hidden="true" />}
