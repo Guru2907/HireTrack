@@ -8,7 +8,7 @@ const PLACEMENT = {
   // centered card: confirmations
   center: {
     wrap: 'items-end justify-center p-4 sm:items-center',
-    panel: 'w-full max-w-md rounded-md animate-pop-in',
+    panel: 'w-full max-w-md rounded-md border animate-pop-in',
   },
   // right-hand sheet: forms
   sheet: {
@@ -73,7 +73,7 @@ export default function Dialog({ open, onClose, title, description, children, fo
 
   return createPortal(
     <div className={`fixed inset-0 z-50 flex ${layout.wrap}`}>
-      <div className="absolute inset-0 animate-fade-in bg-ink/40" onMouseDown={() => onClose?.()} aria-hidden="true" />
+      <div className="absolute inset-0 animate-fade-in bg-scrim/60" onMouseDown={() => onClose?.()} aria-hidden="true" />
       <div
         ref={panelRef}
         id={id}
@@ -82,7 +82,7 @@ export default function Dialog({ open, onClose, title, description, children, fo
         aria-labelledby={labelledBy || (title ? titleId : undefined)}
         aria-describedby={description ? descriptionId : undefined}
         tabIndex={-1}
-        className={`relative flex flex-col overflow-hidden border-line bg-paper-raised shadow-[0_24px_60px_-20px_rgba(27,26,23,0.35)] focus:outline-none ${layout.panel}`}
+        className={`relative flex flex-col overflow-hidden border-line bg-paper-raised focus:outline-none ${layout.panel}`}
       >
         {title && (
           <div className="flex items-start justify-between gap-4 border-b border-line px-6 py-5">

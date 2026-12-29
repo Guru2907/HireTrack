@@ -3,16 +3,22 @@ export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
     extend: {
-      // "The Ledger": warm paper, ink, hairline rules, one vermilion accent.
+      // "Night ledger": charcoal page, cream ink, hairline rules, one gold accent.
+      // Contrast is noted against paper.raised (cards) where it decided the shade.
       colors: {
-        paper: { DEFAULT: '#F7F5F0', raised: '#FCFBF8', sunk: '#EFECE4' },
-        ink: { DEFAULT: '#1B1A17', soft: '#45423B', muted: '#6B675D', faint: '#A39E92' },
-        line: { DEFAULT: '#E4E0D6', strong: '#CFC9BB' },
-        accent: { DEFAULT: '#C2410C', hover: '#A3360A', soft: '#FBEDE5' },
-        danger: { DEFAULT: '#B42318', hover: '#912018', soft: '#FCEDEB' },
-        success: { DEFAULT: '#00785C', soft: '#E6F2EE' },
-        // Application statuses. Validated as a categorical set on the paper surface (CVD ΔE >= 8).
-        status: { applied: '#3B6EA8', interview: '#B57A0A', offer: '#00785C', rejected: '#B0619B' },
+        paper: { DEFAULT: '#18171B', raised: '#212026', sunk: '#2E2C34' },
+        ink: { DEFAULT: '#F4EFE4', soft: '#D2CCBF', muted: '#A9A49A', faint: '#9C978D' },
+        // `line` is for decorative rules; `line.control` (3.2:1) is for anything you can type in or press.
+        line: { DEFAULT: '#34323B', control: '#706C78' },
+        accent: { DEFAULT: '#E8B64A', hover: '#F2C769', soft: '#4A3B1C' },
+        danger: { DEFAULT: '#F0857A', hover: '#F5A198', soft: '#3A2226' },
+        success: { DEFAULT: '#4DBB95', soft: '#1C312B' },
+        // Dark text for solid accent and danger fills.
+        'on-fill': '#18171B',
+        scrim: '#000000',
+        // Application statuses: small dots and bars, always next to a text label, never colour alone.
+        // Interview is a deeper amber than the accent so a status never reads as a button.
+        status: { applied: '#6FA0DA', interview: '#B57A0A', offer: '#4DBB95', rejected: '#B0619B' },
       },
       fontFamily: {
         sans: ['"IBM Plex Sans"', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],

@@ -46,15 +46,16 @@ export default function App() {
         toastOptions={{
           duration: 3500,
           style: {
-            background: '#1B1A17',
-            color: '#F7F5F0',
+            background: 'var(--toast-bg)',
+            color: 'var(--toast-text)',
+            border: '1px solid var(--toast-border)',
             borderRadius: '5px',
             fontFamily: '"IBM Plex Sans", system-ui, sans-serif',
             fontSize: '14px',
             padding: '10px 14px',
           },
-          success: { iconTheme: { primary: '#5FB89A', secondary: '#1B1A17' } },
-          error: { iconTheme: { primary: '#F08A7B', secondary: '#1B1A17' } },
+          success: { iconTheme: { primary: 'var(--toast-success)', secondary: 'var(--toast-bg)' } },
+          error: { iconTheme: { primary: 'var(--toast-error)', secondary: 'var(--toast-bg)' } },
         }}
       />
     </>

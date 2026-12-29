@@ -2,10 +2,10 @@ const BASE =
   'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-[5px] border font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50';
 
 const VARIANTS = {
-  primary: 'border-accent bg-accent text-white hover:border-accent-hover hover:bg-accent-hover',
-  secondary: 'border-line-strong bg-paper-raised text-ink hover:border-ink-muted hover:bg-white',
+  primary: 'border-accent bg-accent text-on-fill hover:border-accent-hover hover:bg-accent-hover',
+  secondary: 'border-line-control bg-paper-raised text-ink hover:border-ink-muted hover:bg-paper-sunk',
   ghost: 'border-transparent bg-transparent text-ink-soft hover:bg-paper-sunk hover:text-ink',
-  danger: 'border-danger bg-danger text-white hover:border-danger-hover hover:bg-danger-hover',
+  danger: 'border-danger bg-danger text-on-fill hover:border-danger-hover hover:bg-danger-hover',
 };
 // "closing" was the old red cancel/reset style; it now maps to the neutral secondary style.
 VARIANTS.closing = VARIANTS.secondary;

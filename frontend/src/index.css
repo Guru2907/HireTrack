@@ -5,6 +5,7 @@
 
 @layer base {
   html {
+    color-scheme: dark;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -21,6 +22,24 @@
 
   ::selection {
     background: theme('colors.accent.soft');
+  }
+
+  /* Browsers paint autofilled fields in their own colour; keep them on the card surface. */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus {
+    -webkit-text-fill-color: theme('colors.ink.DEFAULT');
+    -webkit-box-shadow: 0 0 0 1000px theme('colors.paper.raised') inset;
+    caret-color: theme('colors.ink.DEFAULT');
+  }
+
+  /* react-hot-toast is styled from JS (App.jsx), so it reads the theme through these. */
+  :root {
+    --toast-bg: theme('colors.paper.raised');
+    --toast-text: theme('colors.ink.DEFAULT');
+    --toast-border: theme('colors.line.control');
+    --toast-success: theme('colors.success.DEFAULT');
+    --toast-error: theme('colors.danger.DEFAULT');
   }
 }
 
@@ -57,7 +76,7 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background-color: theme('colors.line.strong');
+  background-color: theme('colors.line.control');
   border-radius: 9999px;
   border: 2px solid theme('colors.paper.DEFAULT');
 }
@@ -69,5 +88,5 @@
 /* Firefox */
 * {
   scrollbar-width: thin;
-  scrollbar-color: theme('colors.line.strong') transparent;
+  scrollbar-color: theme('colors.line.control') transparent;
 }
